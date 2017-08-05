@@ -9,6 +9,8 @@ all: $(TARGETS)
 
 ../%.jpg: %.jpg play.png
 	convert $+ $(position) -composite $@
+../escape.jpg: escape.jpg play2.png
+	convert $+ $(position) -composite $@
 
 play2.svg: play.svg
 	perl -pe 's/\b((fill|stroke)-opacity=)"[\d\.]*"/\1"0.7"/' $< >$@
