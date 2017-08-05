@@ -1,7 +1,7 @@
 size = 40x32
 position = -gravity southeast -geometry +15+15
 
-TARGETS = ../demo.jpg
+TARGETS = ../demo.jpg ../escape.jpg
 all: $(TARGETS)
 
 %.png: %.svg
